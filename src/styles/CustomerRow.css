@@ -1,0 +1,100 @@
+.customer-row {
+  display: flex;
+  width: 100%;
+  height: 50px;
+  border-bottom: 1px solid #f0f0f0;
+  background-color: #ffffff;
+  transition: background-color 0.15s ease;
+}
+
+.customer-row:hover {
+  background-color: #f9f9f9;
+}
+
+.customer-row td {
+  flex: 1;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  color: #333;
+  border-right: 1px solid #f0f0f0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.customer-row td:last-child {
+  border-right: none;
+}
+
+.checkbox-col {
+  flex: 0 0 50px !important;
+  min-width: 50px;
+  padding: 10px 8px !important;
+  justify-content: center;
+}
+
+.checkbox-col input {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+}
+
+.name-col {
+  flex: 1.5;
+}
+
+.name-with-avatar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-color: #e0e0e0;
+}
+
+.name-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.customer-name {
+  font-weight: 600;
+  color: #1a1a1a;
+  font-size: 13px;
+}
+
+.customer-phone {
+  font-size: 11px;
+  color: #999;
+  margin-top: 2px;
+}
+
+.score-col {
+  flex: 0.8;
+  font-weight: 600;
+}
+
+.email-col {
+  flex: 1.2;
+  color: #666;
+}
+
+.date-col {
+  flex: 1.2;
+  color: #999;
+  font-size: 12px;
+}
+
+.added-by-col {
+  flex: 1;
+  color: #666;
+}
